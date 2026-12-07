@@ -1,0 +1,70 @@
+INNOVA — QR pour le concours
+
+1. Extrais tout le ZIP. Sur le PC Windows, ouvre Lancer-INNOVA.bat.
+   Pour ta boîte holographique, utilise Lancer-INNOVA-Hologramme.bat.
+   Garde la fenêtre du serveur ouverte pendant la démo.
+
+2. Pose « Où est le pavillon SITE ? », attends la réponse et clique sur Terminer.
+   Le QR essaie Cloudflare. Si le service ou sa clé échoue, INNOVA essaie le QR local.
+   Le QR local fonctionne avec le PC et l’iPhone sur le même réseau privé.
+   Si un QR Cloudflare apparaît mais ne s’ouvre pas, clique sur « QR réseau privé ».
+   Un Wi-Fi d’école peut isoler les appareils. Préfère un routeur privé ou un
+   point d’accès d’un deuxième téléphone auquel les deux appareils se connectent.
+   Sur Windows, autorise Python sur le réseau privé si Windows le demande.
+
+3. Scanne avec l’appareil photo de l’iPhone. La page doit afficher la question,
+   la réponse et les liens, dont la carte et l’itinéraire quand ils existent.
+   Essaie aussi « Ouvrir le lien du QR » sur le PC. Un QR local expire après une
+   heure ou à la fermeture de la borne.
+
+4. « Enregistrer la discussion sur cet appareil » fournit aussi une copie HTML
+   avec les liens. Elle est disponible même si le QR ne peut pas être créé.
+   Ouvre le fichier téléchargé dans un navigateur pour le montrer.
+
+Pour appliquer le petit correctif à ton dossier Fusion déjà installé, ferme
+INNOVA. Extrais le petit ZIP dans le dossier qui contient déjà app.py et
+Lancer-INNOVA.bat. Accepte le remplacement des trois fichiers. Relance INNOVA.
+
+Cloudflare seulement : HTTP 401 signifie que le Worker a refusé la clé de
+transfert. La même valeur doit être dans le secret Cloudflare INNOVA_API_KEY et
+dans le PC via Configurer-QR-Permanent.bat. La clé n’est ni ton mot de passe
+Windows ni ta clé Gemini. Tu peux faire la démo avec le secours local.
+
+QR PUBLIC DURABLE — à configurer une fois dans Cloudflare
+1. Ouvre ton Worker innova-recapitulatif dans Workers & Pages.
+2. Dans Edit code, remplace le code par CLOUDFLARE_RECAP.mjs et clique Deploy.
+   Garde le même Worker et son adresse. Vérifie que RECAPS pointe vers
+   INNOVA_RECAPS et que INNOVA_API_KEY est de type Secret.
+3. Avec Configurer-QR-Permanent.bat, enregistre la même valeur sur le PC.
+4. Lance Tester-QR-Cloudflare.bat, puis ouvre le lien obtenu sur un iPhone
+   en données mobiles. Ferme INNOVA sur le PC et recharge le lien sur l’iPhone.
+   Recommence avec une session de démo comportant une carte.
+Le nouveau Worker conserve les nouveaux liens sans date d’expiration.
+Ils restent accessibles tant que le Worker, le domaine et l’entrée KV existent.
+Toute personne ayant le lien peut ouvrir la discussion. Utilise des questions
+de démo sans renseignements personnels et ne partage pas les liens privés.
+Les anciens liens peuvent encore avoir l’expiration assignée avant la mise à jour.
+Le QR réseau privé reste une solution de secours d’une heure.
+
+Au premier écran, Clair et Sombre sont sous Français et English.
+En portrait, la carte et la discussion sont sous Gee-Gee. En paysage,
+Gee-Gee est à gauche et la discussion est à droite.
+Sur l’écran d’accueil suivant, active le mode automatique, autorise la caméra,
+puis présente une main ouverte à la caméra. Essaie sous l’éclairage du concours.
+Les images de la caméra sont analysées sur l’appareil pour reconnaître la main.
+
+ESSAI SUR IPAD / ÉCRAN TACTILE
+Sur ton PC, ouvre Lancer-INNOVA-Tablette.bat. Garde le PC et l’iPad sur le même
+Wi-Fi privé. Sur le PC, ouvre la conversation, puis clique « Ouvrir sur tablette »
+tout en bas. Avec l’appareil photo de l’iPad, scanne ce QR de connexion et ouvre
+le lien dans Safari. Essaie les boutons Portrait et Paysage sur l’iPad.
+Ce QR ouvre l’interface tactile. Le QR « Terminer » ouvre un récapitulatif.
+Le PC garde le serveur, la caméra et l’écoute automatique. Sur la tablette,
+utilise le clavier tactile. Pour l’écran géant connecté au PC, tu peux activer
+« Mode holographique » sur le PC afin de garder Gee-Gee bien centré.
+
+MODE AUTOMATIQUE
+INNOVA attend environ 3,5 secondes de silence, puis ferme le micro pendant
+sa réponse. Il attend encore un court instant avant de réécouter. Place la
+personne qui parle près du micro. Si la salle est très bruyante, le champ tactile
+reste disponible. Teste le micro et les haut-parleurs du concours sur place.

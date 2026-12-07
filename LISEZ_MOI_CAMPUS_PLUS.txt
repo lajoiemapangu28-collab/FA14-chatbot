@@ -1,0 +1,11 @@
+INNOVA — CAMPUS PLUS (fa14-campus-plus)
+Extraire intégralement le ZIP. Fermer l'ancienne fenêtre de serveur et lancer Lancer-INNOVA.bat.
+Le navigateur doit afficher fa14-campus-plus dans l'adresse ou dans /api/version.
+La mascotte et les assets de la version INTENTION sont conservés.
+Nouveautés : navigation Ottawa, O-Train, sports, pharmacie, logement et stationnement;
+délai de silence 2 s; protection après lecture 1,5 s; liens d'itinéraire externes.
+Pour tablette : Lancer-INNOVA-Tablette.bat, même Wi-Fi privé, voir GUIDE_TABLETTE.md.
+Le micro de Safari nécessite HTTPS. Le serveur local n'est pas une URL publique.
+L'API Gemini existante nécessite une clé valide et un quota disponible (Configurer-Gemini.bat).
+Les réponses locales ne constituent pas un modèle de langage universel. Les itinéraires intérieurs
+non confirmés ne sont pas inventés. Les horaires de transport doivent être vérifiés sur OC Transpo.

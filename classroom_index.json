@@ -1,0 +1,360 @@
+{
+  "crx": {
+    "source": "https://www.uottawa.ca/about-us/information-technology/services/classrooms-and-equipment/learning-crossroads-teaching-spaces-layout",
+    "rooms": [
+      "C010",
+      "C020",
+      "C030",
+      "C040",
+      "C140",
+      "C240",
+      "C307",
+      "C308",
+      "C309",
+      "C320",
+      "C323",
+      "C324",
+      "C327",
+      "C407",
+      "C408",
+      "C423",
+      "C424",
+      "C427"
+    ],
+    "levels": {
+      "C140": [
+        1,
+        "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2025-12/CRX-LMX%20%28016%29%20-%20Accessibility%20-%20Labelle%20-%2016.12.2025.pdf"
+      ],
+      "C240": [
+        2,
+        "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2025-06/CRX%20-%20Niveau_level%202.pdf"
+      ]
+    }
+  },
+  "marion-hall-mrn": {
+    "source": "https://www.uottawa.ca/about-us/information-technology/services/classrooms-and-equipment/marion-hall-teaching-spaces-layout",
+    "rooms": [
+      "021",
+      "130",
+      "150"
+    ],
+    "levels": {}
+  },
+  "montpetit-hall-mnt": {
+    "source": "https://www.uottawa.ca/about-us/information-technology/services/classrooms-and-equipment/montpetit-hall-teaching-spaces-layout",
+    "rooms": [
+      "103",
+      "201",
+      "202",
+      "203",
+      "204",
+      "207"
+    ],
+    "levels": {
+      "202": [
+        2,
+        "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2026-09/Montpetit%20-%20Niveau_level%202.pdf"
+      ],
+      "203": [
+        2,
+        "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2026-09/Montpetit%20-%20Niveau_level%202.pdf"
+      ],
+      "207": [
+        2,
+        "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2026-09/Montpetit%20-%20Niveau_level%202.pdf"
+      ]
+    }
+  },
+  "site": {
+    "source": "https://www.uottawa.ca/about-us/information-technology/services/classrooms-and-equipment/site-complex-teaching-spaces-layout",
+    "rooms": [
+      "A0150",
+      "B0138",
+      "C0136",
+      "F0126",
+      "G0103",
+      "H0104",
+      "J0106"
+    ],
+    "levels": {}
+  },
+  "simard-hall-smd": {
+    "source": "https://www.uottawa.ca/about-us/information-technology/services/classrooms-and-equipment/simard-hall-teaching-spaces-layout",
+    "rooms": [
+      "204",
+      "221",
+      "222",
+      "224",
+      "226",
+      "227",
+      "330",
+      "402",
+      "422",
+      "423",
+      "425",
+      "427",
+      "428",
+      "429",
+      "430",
+      "503"
+    ],
+    "levels": {
+      "204": [
+        2,
+        "https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/2024-02/simard_hall_-_hazardous_materials_survey_and_2022_reassessment_-_uottawa.pdf#page=116"
+      ]
+    }
+  },
+  "1-stewart": {
+    "source": "https://www.uottawa.ca/about-us/1-stewart-teaching-spaces-layout",
+    "rooms": [
+      "125"
+    ],
+    "levels": {}
+  },
+  "200-lees-fhs": {
+    "source": "https://www.uottawa.ca/about-us/faculty-health-sciences-teaching-spaces-layout",
+    "rooms": [
+      "130",
+      "131"
+    ],
+    "levels": {}
+  },
+  "colonel-hall-cby": {
+    "source": "https://www.uottawa.ca/about-us/colonel-hall-teaching-spaces-layout",
+    "rooms": [
+      "B012",
+      "B202",
+      "B205",
+      "C03"
+    ],
+    "levels": {}
+  },
+  "desmarais-hall": {
+    "source": "https://www.uottawa.ca/about-us/desmarais-hall-dms-teaching-spaces-plan",
+    "rooms": [
+      "10143",
+      "10161",
+      "1110",
+      "11143",
+      "11161",
+      "1120",
+      "1130",
+      "1140",
+      "1150",
+      "1160",
+      "3105",
+      "8143",
+      "8161",
+      "9143",
+      "9161"
+    ],
+    "levels": {}
+  },
+  "fauteux-hall": {
+    "source": "https://www.uottawa.ca/about-us/fauteux-hall-teaching-spaces-layout",
+    "rooms": [
+      "133",
+      "135",
+      "136",
+      "137",
+      "147",
+      "147A",
+      "147B",
+      "2112",
+      "227",
+      "232",
+      "235",
+      "302",
+      "309",
+      "315",
+      "316",
+      "323",
+      "325",
+      "333",
+      "351",
+      "359",
+      "361",
+      "401",
+      "402",
+      "413",
+      "416"
+    ],
+    "levels": {}
+  },
+  "social-sciences-building": {
+    "source": "https://www.uottawa.ca/about-us/social-sciences-building-teaching-spaces-layout",
+    "rooms": [
+      "1003",
+      "1005",
+      "1006",
+      "1007",
+      "1030",
+      "11003",
+      "12003",
+      "14001",
+      "14005",
+      "2005",
+      "227",
+      "4012",
+      "4013",
+      "4014",
+      "5023",
+      "6004",
+      "6032",
+      "7003",
+      "7035",
+      "8003",
+      "9003"
+    ],
+    "levels": {}
+  },
+  "hagen-hall": {
+    "source": "https://www.uottawa.ca/about-us/hagen-hall-teaching-spaces-layout",
+    "rooms": [
+      "302",
+      "305"
+    ],
+    "levels": {}
+  },
+  "hamelin-hall": {
+    "source": "https://www.uottawa.ca/about-us/hamelin-hall-teaching-spaces-layout",
+    "rooms": [
+      "033",
+      "257"
+    ],
+    "levels": {}
+  },
+  "lamoureux-hall-lmx": {
+    "source": "https://www.uottawa.ca/about-us/lamoureux-hall-teaching-spaces-layout",
+    "rooms": [
+      "219",
+      "220",
+      "221",
+      "223",
+      "242",
+      "243",
+      "257",
+      "258",
+      "339",
+      "342",
+      "360",
+      "390",
+      "405",
+      "407"
+    ],
+    "levels": {}
+  },
+  "minto-sports-complex": {
+    "source": "https://www.uottawa.ca/about-us/minto-sports-complex-teaching-spaces-layout",
+    "rooms": [
+      "217",
+      "218"
+    ],
+    "levels": {}
+  },
+  "mrt": {
+    "source": "https://www.uottawa.ca/about-us/morisset-hall-teaching-spaces-layout",
+    "rooms": [
+      "015",
+      "205",
+      "211",
+      "212",
+      "218",
+      "219",
+      "221",
+      "250",
+      "251",
+      "252",
+      "256"
+    ],
+    "levels": {}
+  },
+  "roger-guindon-hall-rgn": {
+    "source": "https://www.uottawa.ca/about-us/roger-guindon-hall-teaching-spaces-layout",
+    "rooms": [
+      "1007",
+      "2003",
+      "2005",
+      "2007",
+      "2008",
+      "2012",
+      "2021",
+      "2022",
+      "2052",
+      "2054",
+      "2055",
+      "2113",
+      "2149",
+      "3001",
+      "3248"
+    ],
+    "levels": {}
+  },
+  "stem": {
+    "source": "https://www.uottawa.ca/about-us/stem-teaching-spaces-layout",
+    "rooms": [
+      "224"
+    ],
+    "levels": {}
+  },
+  "tabaret-hall": {
+    "source": "https://www.uottawa.ca/about-us/tabaret-hall-teaching-spaces-layout-0",
+    "rooms": [
+      "019",
+      "021",
+      "309",
+      "311",
+      "315",
+      "317",
+      "319",
+      "323",
+      "325",
+      "327",
+      "333"
+    ],
+    "levels": {}
+  },
+  "res-thompson": {
+    "source": "https://www.uottawa.ca/about-us/thompson-residence-teaching-spaces-layout",
+    "rooms": [
+      "054",
+      "124",
+      "133"
+    ],
+    "levels": {}
+  },
+  "vanier-hall-vnr": {
+    "source": "https://www.uottawa.ca/about-us/vanier-hall-teaching-spaces-layout",
+    "rooms": [
+      "1050",
+      "1075",
+      "1095",
+      "2027",
+      "2075",
+      "2095",
+      "3035",
+      "3075",
+      "3076",
+      "4084",
+      "5040",
+      "5070"
+    ],
+    "levels": {}
+  },
+  "wilbrod": {
+    "source": "https://www.uottawa.ca/about-us/wilbrod-teaching-spaces-layout",
+    "rooms": [
+      "102",
+      "103",
+      "104",
+      "105",
+      "108",
+      "110",
+      "115",
+      "116"
+    ],
+    "levels": {}
+  }
+}

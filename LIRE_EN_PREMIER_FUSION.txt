@@ -1,0 +1,11 @@
+INNOVA FUSION — version concours
+
+Cette fusion conserve l’interface complète FA14 (mascotte animée, caméra, veille, voix, langues, cartes, horaires, itinéraires et choix d’orientation) et reprend le nouveau transfert QR Cloudflare de la nouvelle édition.
+
+Démarrage : double-cliquez sur Lancer-INNOVA.bat. Ne remplacez pas votre version précédente.
+
+QR : le service Cloudflare doit disposer de la variable secrète INNOVA_API_KEY correspondant au fichier LOCALAPPDATA\INNOVA\recap-key.txt. La clé ne doit pas être partagée. Si besoin, utilisez Configurer-QR-Permanent.bat. Le téléphone doit avoir accès à Internet.
+
+Attention : le transfert QR n'a pas pu être vérifié en direct avec votre Cloudflare et votre clé. La détection caméra requiert une permission du navigateur. La reconnaissance et les voix varient selon le navigateur et les langues. Gemini doit être configuré pour les questions générales.
+
+CONFIDENTIALITÉ : ne demandez pas d'informations sensibles. Le QR envoie le récapitulatif vers Cloudflare ; les requêtes Gemini peuvent être envoyées à un fournisseur externe.

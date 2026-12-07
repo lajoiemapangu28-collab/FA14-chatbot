@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INNOVA | Guide du campus</title>
+<link rel="stylesheet" href="/static/style.css?v={{ build }}">
+<link rel="stylesheet" href="/static/fa14-signature.css?v={{ build }}-fa14-contrast-2">
+<link rel="stylesheet" href="/static/innova-unifie.css?v={{ build }}">
+<script src="/static/theme.js?v={{ build }}"></script>
+<script src="/static/mascot.js?v={{ build }}" defer></script>
+<script src="/static/mascot-local.js?v={{ build }}" defer></script>
+<script src="/static/app.js?v={{ build }}" defer></script>
+<script src="/static/kiosk-location.js?v={{ build }}" type="module"></script>
+<script type="module" src="/static/vendor/model-viewer-4.1.0.min.js"></script>
+<link rel="stylesheet" href="/static/fusion-orientation.css?v={{ build }}">
+<link rel="stylesheet" href="/static/concours.css?v={{ build }}">
+</head>
+<body data-kiosk-origin="{{ kiosk_origin }}"{% if tablet_view %} data-tablet="true"{% endif %}>
+<header class="top">
+ <a class="brand" href="/" aria-label="Université d’Ottawa"><img class="fa14-university-logo" src="/static/uottawa-veille.png" alt=""/><span>uOttawa<small>UNIVERSITÉ D’OTTAWA</small></span></a>
+ <div class="tools"><div class="layout-switch" role="group" aria-label="Orientation · conversation"><button type="button" data-view="portrait">Portrait</button><button type="button" data-view="landscape">Paysage</button></div><select id="theme-setting" aria-label="Apparence"></select><div class="languages" aria-label="Language"><button id="fr" aria-pressed="true">FR</button><button id="en" aria-pressed="false">EN</button></div><button id="sound" class="icon-button" aria-pressed="false"></button><input id="volume" type="range" min="0" max="1" step="0.05" value="0.8" hidden><button id="finish" class="outline" data-copy="finish">Terminer</button></div>
+</header>
+<main class="layout">
+ <section class="chat" aria-labelledby="heading">
+ <aside class="mascot" aria-label="Gee-Gee">
+  <div class="mascot-heading"><span data-copy="campus">UNIVERSITÉ D’OTTAWA</span><h2>Gee-Gee<span>.</span></h2></div>
+  <div class="photo" id="avatar">
+   <div class="mascot-stage" data-scene="Idle">
+    <canvas aria-hidden="true"></canvas>
+    <model-viewer loading="eager" src="/static/models/gee-gees-gestes.glb?v={{ build }}" alt="Mascotte Gee-Gees" animation-name="Idle" camera-controls disable-zoom disable-pan
+                  interaction-prompt="none" camera-orbit="7deg 83deg auto" environment-image="neutral" shadow-intensity="0.45"></model-viewer>
+    <div class="mascot-dream" aria-hidden="true"><span>Z</span><span>z</span><span>✦</span><span>☾</span></div>
+   </div>
+  </div>
+  <div class="mascot-footer"><span class="pulse"></span><span id="state" role="status"></span></div>
+ </aside>
+  <div class="intro"><div class="eyebrow"><span></span><span data-copy="eyebrow">GUIDE DU CAMPUS</span></div>
+   <h1 id="heading" data-copy="heading">Bonjour ! Je suis Innova. Comment puis-je vous aider ?</h1>
+   <p data-copy="description">Un pavillon à trouver, un service à découvrir ? Posez-moi votre question sur le campus de l’Université d’Ottawa.</p>
+  </div>
+  <div class="messages" id="messages" role="log" aria-live="polite"></div>
+  <div id="suggestions" class="suggestions">
+   <h2 data-copy="suggest">PAR OÙ COMMENCER ?</h2>
+   <div class="cards">
+    <button data-topic="map"><span class="topic-icon" data-icon="pin"></span><span><strong data-copy="map">Se repérer</strong><small data-copy="mapNote">Pavillons et carte</small></span><span class="arrow" data-icon="arrow"></span></button>
+    <button data-topic="studentCard"><span class="topic-icon" data-icon="grid"></span><span><strong data-copy="studentCard">Carte étudiante</strong><small data-copy="studentCardNote">Obtenir ou remplacer</small></span><span class="arrow" data-icon="arrow"></span></button>
+    <button data-topic="timetable"><span class="topic-icon" data-icon="book"></span><span><strong data-copy="timetable">Horaires de cours</strong><small data-copy="timetableNote">Chercher par code de cours</small></span><span class="arrow" data-icon="arrow"></span></button>
+    <button data-topic="library"><span class="topic-icon" data-icon="book"></span><span><strong data-copy="library">Bibliothèque</strong><small data-copy="libraryNote">Trouver Morisset</small></span><span class="arrow" data-icon="arrow"></span></button>
+    <button data-topic="food"><span class="topic-icon" data-icon="food"></span><span><strong data-copy="food">Où manger</strong><small data-copy="foodNote">Cafés et restaurants</small></span><span class="arrow" data-icon="arrow"></span></button>
+    <button data-topic="services"><span class="topic-icon" data-icon="grid"></span><span><strong data-copy="services">Vie étudiante</strong><small data-copy="servicesNote">Services et activités</small></span><span class="arrow" data-icon="arrow"></span></button>
+   </div>
+  </div>
+  <div class="bottom">
+   <div id="notice" aria-live="polite"></div>
+   <div id="keyboard" class="keyboard" hidden aria-label="Keyboard"></div>
+   <form id="ask" class="composer">
+    <button type="button" id="keys" class="icon-button" aria-expanded="false"></button>
+    <input type="text" id="question" autocomplete="off" maxlength="500" required>
+    <button type="button" id="mic" class="icon-button"{% if tablet_view %} hidden{% endif %}></button>
+    <button id="send" class="send" type="submit"></button>
+   </form>
+   <div class="privacy"><span data-icon="lock"></span><span data-copy="privacy">Les échanges de cette session peuvent être transmis à un service externe pour répondre ou créer un récapitulatif QR. Ne partagez pas de données sensibles.</span></div>
+  </div>
+ </section>
+</main>
+<footer class="footer"><span>INNOVA · <span data-copy="prototype">PROTOTYPE U-GUIDE</span></span><button type="button" data-location-settings>Emplacement de la borne</button>{% if tablet_enabled and not tablet_view %}<button type="button" id="tablet-pair">Ouvrir sur tablette</button>{% endif %}<button type="button" id="hologram-mode" data-copy="hologram">Mode holographique</button><button id="standby" data-copy="standby">Mode borne</button><a id="campusMap" target="_blank" rel="noopener" data-copy="officialMap">Carte officielle du campus</a></footer>
+<dialog id="summary"><div class="dialog-body"><h2>Emportez votre conversation avec vous</h2><p>Scannez le QR code pour retrouver votre conversation sur votre téléphone.</p><div class="recap-scan"><img id="qr" alt="Code QR INNOVA" hidden><p id="qrStatus" role="status"></p><a id="recap-file" download="INNOVA-conversation.html" hidden>Enregistrer la discussion</a><button type="button" id="qr-local" class="outline" hidden>QR réseau privé</button><a id="qr-link" target="_blank" rel="noopener" hidden>Ouvrir le lien du QR code</a></div><button id="reset" class="send" data-copy="reset">Nouvelle session</button><button id="end-visit" class="outline" type="button">Terminer ma visite · Finish visit</button></div></dialog>
+<dialog id="idle" class="idle" aria-label="Bienvenue à uOttawa">
+ <div class="dialog-body fa14-welcome">
+  <div class="layout-switch" role="group" aria-label="Orientation · accueil"><button type="button" data-view="portrait">Portrait</button><button type="button" data-view="landscape">Paysage</button></div>
+  <img class="standby-emblem" src="/static/uottawa-veille.png" alt="Université d’Ottawa · University of Ottawa">
+  <div id="mascot-standby"></div>
+  <button type="button" class="outline" id="hologram-exit" data-copy="hologramExit" hidden>Quitter le mode holographique</button>
+  <section id="fa14-language-stage" class="fa14-welcome-stage" aria-labelledby="fa14-language-title">
+   <p class="fa14-kicker">UNIVERSITÉ D’OTTAWA · UNIVERSITY OF OTTAWA</p>
+   <p class="kiosk-greeting">Bonjour, je suis INNOVA <span>· Hi, I’m INNOVA</span></p>
+   <h2 id="fa14-language-title">Choisissez votre langue<br><span>Choose your language</span></h2>
+   <div class="fa14-language-buttons"><button type="button" id="fa14-pick-fr">FR <small>Français</small></button><button type="button" id="fa14-pick-en">EN <small>English</small></button></div>
+   <div class="standby-themes" role="group" aria-label="Apparence / Appearance">
+    <button type="button" data-standby-theme="light">Clair · Light</button>
+    <button type="button" data-standby-theme="dark">Sombre · Dark</button>
+   </div>
+  </section>
+  <section id="fa14-start-stage" class="fa14-welcome-stage" hidden aria-labelledby="fa14-welcome-title">
+   <p class="fa14-kicker">uOTTAWA · FA14</p><h2 id="fa14-welcome-title">Bienvenue sur Innova</h2>
+   <img class="fa14-tabaret-photo" src="https://www.uottawa.ca/about-us/sites/g/files/bhrskd336/files/styles/max_width_l_1470px/public/2021-08/20150821-RL-TABARET-MORNING-SUMMER-24.jpg?itok=6KCz4cUp" alt="Pavillon Tabaret, Université d’Ottawa" loading="eager" referrerpolicy="no-referrer">
+   <p id="fa14-welcome-subtitle">Votre campus, à portée de voix.</p>
+   <button id="start" class="send">Touchez pour commencer</button>
+   <button type="button" class="outline" data-location-settings id="fa14-location-choice">Choisissez votre emplacement</button>
+   <button id="camera" class="outline"{% if tablet_view %} hidden{% endif %}>Activer le mode automatique</button>
+   <button type="button" id="fa14-back-language" class="fa14-back">← FR / EN</button>
+   <p id="cameraStatus" aria-live="polite"></p><video id="preview" muted playsinline hidden></video>
+  </section>
+ </div>
+</dialog>
+<dialog id="kiosk-location" aria-labelledby="location-heading">
+ <form class="dialog-body">
+  <h2 id="location-heading">Emplacement de la borne</h2>
+  <button id="location-detect" type="button" class="outline">Détecter l’emplacement</button>
+  <label for="location-building">Pavillon où se trouve la borne</label>
+  <select id="location-building" required></select>
+  <p id="location-status" role="status"></p>
+  <div id="location-preview"></div>
+  <div class="location-actions">
+   <button id="location-save" class="send" type="submit">Confirmer le pavillon</button>
+   <button id="location-close" class="outline" type="button">Fermer</button>
+  </div>
+ </form>
+</dialog>
+{% if tablet_enabled and not tablet_view %}
+<dialog id="tablet-pairing" aria-labelledby="tablet-pair-title"><div class="dialog-body">
+<h2 id="tablet-pair-title">Ouvrir sur tablette</h2>
+<p>Scannez ce QR avec une tablette connectée au même Wi-Fi privé.</p>
+<img id="tablet-pair-qr" alt="Code QR pour ouvrir U-Guide sur la tablette" hidden>
+<a id="tablet-pair-url" hidden></a>
+<p id="tablet-pair-error" role="status"></p>
+<form method="dialog"><button class="outline">Fermer</button></form>
+</div></dialog>
+{% endif %}
+</body>
+</html>
